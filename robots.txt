@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://unique-gaufre-e1181b.netlify.app/sitemap.xml
